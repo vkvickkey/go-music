@@ -34,6 +34,11 @@ object GoConstants {
 
     // song visualization options
     const val FN = "1"
+    
+    // covers options
+    const val COVERS_OFF = "0"
+    const val COVERS_LIST = "1"
+    const val COVERS_GRID = "2"
 
     // sorting
     const val DEFAULT_SORTING = 0
