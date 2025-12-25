@@ -5,7 +5,7 @@
     <string name="yes">Sim</string>
     <string name="no">Não</string>
     <string name="artists">Artistas</string>
-    <string name="artist_info">%1d Álbum(ns), %2d Música(s)</string>
+    <string name="artist_info" formatted="false">%1d Álbum(ns), %2d Música(s)</string>
     <string name="folder_info">%1d Música(s)</string>
     <string name="songs">Músicas</string>
     <string name="shuffle_am">Reproduzir todas as músicas aleatoriamente</string>
@@ -18,8 +18,8 @@
     <string name="queue_songs_clear">Limpar fila\?</string>
     <string name="error_no_queue">Nenhuma música na fila.</string>
     <string name="favorites">Favoritos</string>
-    <string name="favorite_added">%1s (%2s) adicionada aos favoritos</string>
-    <string name="favorite_remove">Excluir %1s (%2s) dos favoritos\?</string>
+    <string name="favorite_added" formatted="false">%1s (%2s) adicionada aos favoritos</string>
+    <string name="favorite_remove" formatted="false">Excluir %1s (%2s) dos favoritos\?</string>
     <string name="favorites_clear">Limpar todos os favoritos\?</string>
     <string name="favorite_add">Favorito</string>
     <string name="error_no_favorites">Adicione alguns favoritos primeiro.</string>

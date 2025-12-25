@@ -5,11 +5,11 @@
     <string name="on_close_activity">Vil du stoppe avspillingen?</string>
     <string name="queue_songs_clear">Køen blir tømt. Fortsett\?</string>
     <string name="favorites_clear">Elskede spor blir slettet. Fortsett\?</string>
-    <string name="favorite_remove">%1s (%2s) vil bli slettet fra elskede spor. Fortsett\?</string>
+    <string name="favorite_remove" formatted="false">%1s (%2s) vil bli slettet fra elskede spor. Fortsett\?</string>
     <string name="artists">Artister</string>
     <string name="songs">Spor</string>
     <string name="folders">Mapper</string>
-    <string name="artist_info">%1d album, %2d spor</string>
+    <string name="artist_info" formatted="false">%1d album, %2d spor</string>
     <string name="folder_info">%1d spor</string>
     <string name="sorting_pref">Sortering</string>
     <string name="sorting_pref_default">Forvalg</string>
@@ -24,7 +24,7 @@
     <string name="queue_song_add">%1s lagt til i køen!</string>
     <string name="queue_song_remove">%1s blir slettet fra køen. Fortsett\?</string>
     <string name="favorites">Elskede spor</string>
-    <string name="favorite_added">%1s (%2s) lagt til elskede spor</string>
+    <string name="favorite_added" formatted="false">%1s (%2s) lagt til elskede spor</string>
     <string name="error_no_favorites">Fant ingen elskede spor!</string>
     <string name="error_no_music">Fant ingen musikk :(</string>
     <string name="error_not_ready">Kunne ikke laste inn musikkbiblioteket! :( Dette kan skyldes at SD-kortet blir montert, og tvinger Android\'s MediaStore til å gjenopprette databaseoppføringene. Løsning: prøv igjen senere.</string>

@@ -4,15 +4,15 @@
     <string name="cancel">Batal</string>
     <string name="yes">Iya</string>
     <string name="no">Tidak</string>
-    <string name="on_close_activity">Hentikan pemutaran\?</string>
-    <string name="queue_songs_clear">Hapus antrian\?</string>
-    <string name="favorites_clear">Hapus semua favorit\?</string>
-    <string name="favorite_remove">Hapus %1s (%2s) dari favorit\?</string>
+    <string name="on_close_activity">Hentikan pemutaran?</string>
+    <string name="queue_songs_clear">Hapus antrian?</string>
+    <string name="favorites_clear">Hapus semua favorit?</string>
+    <string name="favorite_remove" formatted="false">Hapus %1s (%2s) dari favorit?</string>
     <string name="artists">Artis</string>
     <string name="songs">Lagu</string>
     <string name="folders">Folder</string>
-    <string name="artist_info">%1d Album, %2d Lagu</string>
-    <string name="folder_info">%1d Lagu</string>
+    <string name="artist_info" formatted="false">%1d Album, %2d Lagu</string>
+    <string name="folder_info" formatted="false">%1d Lagu</string>
     <string name="sorting_pref">Urutan</string>
     <string name="sorting_pref_default">Bawaan</string>
     <string name="sorting_pref_track">No. Trek ↓</string>
@@ -23,10 +23,10 @@
     <string name="favorite_add">Favorit</string>
     <string name="filter_popup_title">Sembunyikan</string>
     <string name="queue">Antrean</string>
-    <string name="queue_song_add">%1s ditambahkan ke antrean!</string>
-    <string name="queue_song_remove">Hapus %1s dari antrian\?</string>
+    <string name="queue_song_add" formatted="false">%1s ditambahkan ke antrean!</string>
+    <string name="queue_song_remove" formatted="false">Hapus %1s dari antrian?</string>
     <string name="favorites">Favorit</string>
-    <string name="favorite_added">%1s (%2s) difavoritkan</string>
+    <string name="favorite_added" formatted="false">%1s (%2s) difavoritkan</string>
     <string name="error_no_favorites">Tambahkan beberapa favorit terlebih dahulu.</string>
     <string name="error_no_music">Tambahkan beberapa musik terlebih dahulu.</string>
     <string name="error_not_ready">Tidak dapat memuat perpustakaan musik! :( coba lepaskan kartu SD dan Coba lagi.</string>
@@ -151,12 +151,12 @@
     <string name="locale_chinese_s">Cina (Sederhana)</string>
     <string name="locale_korean">Korea</string>
     <string name="sleeptimer">Waktu tidur</string>
-    <string name="sleeptimer_enabled">Setop pemutaran %1s setelah</string>
+    <string name="sleeptimer_enabled" formatted="false">Setop pemutaran %1s setelah</string>
     <string name="locale_bulgarian">Bulgaria</string>
     <string name="sleeptimer_stop">Setop</string>
     <string name="sleeptimer_cancel_desc">Setop waktu tidur</string>
     <string name="theme_pref_black_title">Hitam pekat</string>
-    <string name="filters_clear">Hapus filter\?</string>
+    <string name="filters_clear">Hapus filter?</string>
     <string name="confirm_ask_pref_title">Pesan konfirmasi</string>
     <string name="confirm_ask_pref_sum">Minta konfirmasi sebelum melakukan sesuatu</string>
     <string name="notification_actions_pref_title">Tindakan notifikasi tambahan</string>
@@ -172,8 +172,8 @@
     <string name="eq_pref_sum">Paksa gunakan equalizer bawaan</string>
     <string name="locale_finnish">Selesai</string>
     <string name="eq_pref_title">Equalizer bawaan</string>
-    <string name="sorting_pref_reset_confirm">Setel ulang preferensi pengurutan\?</string>
-    <string name="sorting_pref_save">Tetapkan sebagai urutan baku\?</string>
+    <string name="sorting_pref_reset_confirm">Setel ulang preferensi pengurutan?</string>
+    <string name="sorting_pref_save">Tetapkan sebagai urutan baku?</string>
     <string name="sorting_pref_reset_sum">Terapkan ke album dan folder</string>
     <string name="sorting_pref_reset_neutral">Berhenti bertanya</string>
     <string name="sorting_pref_reset">Setel ulang pengurutan trek</string>

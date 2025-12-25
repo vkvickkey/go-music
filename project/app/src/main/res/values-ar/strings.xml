@@ -5,12 +5,12 @@
     <string name="yes">نعم</string>
     <string name="no">لا</string>
     <string name="favorites">الأغاني المفضلة</string>
-    <string name="favorite_added">%1s (%2s) أُضيف إلى الأغاني المفضلة</string>
+    <string name="favorite_added" formatted="false">%1s (%2s) أُضيف إلى الأغاني المفضلة</string>
     <string name="delete">حذف</string>
     <string name="on_close_activity">هل تريد إيقاف التشغيل؟</string>
     <string name="queue_songs_clear">مسح قائمة الانتظار؟</string>
     <string name="favorites_clear">مسح كل المفضلات؟</string>
-    <string name="favorite_remove">مسح %1s (%2s) من المفضلات؟</string>
+    <string name="favorite_remove" formatted="false">مسح %1s (%2s) من المفضلات؟</string>
     <string name="favorites_save_time">حفظ وقت التشغيل الحالي</string>
     <string name="artists">الفنانين</string>
     <string name="albums">الألبومات</string>
@@ -20,7 +20,7 @@
     <string name="equalizer_presets">الإعدادات المسبقة</string>
     <string name="equalizer_bb">تضخيمُ التردُّدات المنخفضة</string>
     <string name="equalizer_v">صوت محيطي</string>
-    <string name="artist_info">%1d الألبومات, %2d  الأغاني</string>
+    <string name="artist_info" formatted="false">%1d الألبومات, %2d  الأغاني</string>
     <string name="folder_info">%1d الأغاني</string>
     <string name="sorting_pref">فرز</string>
     <string name="sorting_pref_default">الافتراضي</string>

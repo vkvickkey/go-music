@@ -18,7 +18,7 @@
     <string name="on_close_activity">Zastavit přehrávání\?</string>
     <string name="queue_songs_clear">Vymazat frontu\?</string>
     <string name="favorites_clear">Vymazat všechny oblíbené\?</string>
-    <string name="favorite_remove">Odstranit %1s (%2s) z oblíbených\?</string>
+    <string name="favorite_remove" formatted="false">Odstranit %1s (%2s) z oblíbených\?</string>
     <string name="favorites_save_time">Uložit pozici skladby</string>
     <string name="albums">Alba</string>
     <string name="songs">Skladby</string>
@@ -26,7 +26,7 @@
     <string name="equalizer">Ekvalizér</string>
     <string name="equalizer_bb">Vylepšení basů</string>
     <string name="equalizer_v">Surround</string>
-    <string name="artist_info">%1d alb, %2d skladeb</string>
+    <string name="artist_info" formatted="false">%1d alb, %2d skladeb</string>
     <string name="folder_info">%1d skladeb</string>
     <string name="sorting_pref_track">Podle čísla skladby ↓</string>
     <string name="sorting_pref_track_inv">Podle čísla skladby ↑</string>
@@ -84,7 +84,7 @@
     <string name="anim_pref_title">Animace</string>
     <string name="filter_pref_title">Filtry</string>
     <string name="favorites">Oblíbené</string>
-    <string name="favorite_added">Skladba %1s (%2s) přidána do oblíbených</string>
+    <string name="favorite_added" formatted="false">Skladba %1s (%2s) přidána do oblíbených</string>
     <string name="content_play">Přehrát/pozastavit</string>
     <string name="content_skip_next">Přeskočit na další</string>
     <string name="theme_pref_auto_title">Systémový</string>

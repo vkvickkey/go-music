@@ -6,7 +6,7 @@
     <string name="notification_actions_fast_seeking">വേഗത്തിൽ അന്വേഷിക്കുന്നു</string>
     <string name="deep_purple">കടും ധൂമ്രനൂൽ</string>
     <string name="error_fs_not_allowed_sum">പിശക്! MPGO-യ്‌ക്കുള്ള ബാറ്ററി ഒപ്റ്റിമൈസേഷൻ ഓഫാക്കുക</string>
-    <string name="sorting_pref_save">അടുക്കൽ സ്ഥിരസ്ഥിതിയായി സജ്ജീകരിക്കണോ\?</string>
+    <string name="sorting_pref_save">അടുക്കൽ സ്ഥിരസ്ഥിതിയായി സജ്ജീകരിക്കണോ?</string>
     <string name="error_unknown_unsupported">എന്തോ കുഴപ്പം സംഭവിച്ചു! :( ഫോർമാറ്റ് പിന്തുണയ്‌ക്കാത്തതാകാം, അല്ലെങ്കിൽ ഫോൾഡർ ആക്‌സസ് ചെയ്യാനാകാത്തതാവാം (പ്രയോഗത്തിന്റെ തെറ്റല്ല!).</string>
     <string name="filters_error">മറഞ്ഞിരിക്കുന്ന ആർട്ടിസ്റ്റുകൾ/ഫോൾഡറുകൾ/ആൽബങ്ങൾ തുറക്കാൻ കഴിഞ്ഞില്ല.</string>
     <string name="error_not_ready">സംഗീത ലൈബ്രറി ലോഡ് ചെയ്യാനായില്ല! :( SD കാർഡ് അൺമൗണ്ട് ചെയ്യുന്നത് Android MediaStore ഡാറ്റാബേസ് പുനർനിർമ്മിക്കുന്നു. പിന്നീട് വീണ്ടും ശ്രമിക്കുക.</string>
@@ -15,9 +15,9 @@
     <string name="yes">അതെ</string>
     <string name="no">ഇല്ല</string>
     <string name="delete">ഇല്ലാതാക്കുക</string>
-    <string name="on_close_activity">പിന്നണ്ണി നിർത്തണോ\?</string>
-    <string name="queue_songs_clear">വരി മായ്‌ക്കണോ\?</string>
-    <string name="favorite_remove">പ്രിയപ്പെട്ടവയിൽ നിന്ന് %1s (%2s) ഇല്ലാതാക്കണോ\?</string>
+    <string name="on_close_activity">പിന്നണ്ണി നിർത്തണോ?</string>
+    <string name="queue_songs_clear">വരി മായ്‌ക്കണോ?</string>
+    <string name="favorite_remove" formatted="false">പ്രിയപ്പെട്ടവയിൽ നിന്ന് %1s (%2s) ഇല്ലാതാക്കണോ?</string>
     <string name="sorting_pref">അടുക്കുന്നു</string>
     <string name="sorting_pref_default">സ്ഥിരസ്ഥിതി</string>
     <string name="sorting_pref_date_added_inv">ആദ്യം ചേർത്തത്</string>
@@ -28,21 +28,21 @@
     <string name="artists">കലാകാരന്മാർ</string>
     <string name="equalizer_v">ചുറ്റുമുള്ള ശബ്ദം</string>
     <string name="favorites">പ്രിയപ്പെട്ടവ</string>
-    <string name="favorite_added">%1s (%2s) പ്രിയപ്പെട്ടത്</string>
+    <string name="favorite_added" formatted="false">%1s (%2s) പ്രിയപ്പെട്ടത്</string>
     <string name="sleeptimer_stop">നിർത്തുക</string>
     <string name="albums">ആൽബങ്ങൾ</string>
-    <string name="artist_info">%1d ആൽബങ്ങൾ, %2d പാട്ടുകൾ</string>
+    <string name="artist_info" formatted="false">%1d ആൽബങ്ങൾ, %2d പാട്ടുകൾ</string>
     <string name="shuffle_am">എല്ലാ പാട്ടുകളും കലക്കുക</string>
     <string name="queue">വരി</string>
     <string name="content_playback_speed">പിന്നണ്ണി വേഗത</string>
-    <string name="queue_song_remove">വരിയിൽ നിന്ന് %1s നീക്കം ചെയ്യണോ\?</string>
+    <string name="queue_song_remove" formatted="false">വരിയിൽ നിന്ന് %1s നീക്കം ചെയ്യണോ?</string>
     <string name="folders">ഫോൾഡറുകൾ</string>
     <string name="sorting_pref_reset">ട്രാക്ക് അടുക്കുന്നത് പുനഃസജ്ജമാക്കുക</string>
     <string name="equalizer_bb">ബാസ് വര്‍ദ്ധന</string>
     <string name="sorting_pref_track">ട്രാക്ക് നമ്പർ പ്രകാരം. ↓</string>
     <string name="sorting_pref_track_inv">ട്രാക്ക് നമ്പർ പ്രകാരം.↑</string>
     <string name="queue_add">വരിയിലേക്ക് ചേർക്കുക</string>
-    <string name="queue_song_add">%1s വരിയിലേക്ക് കൂട്ടിച്ചേർത്തു!</string>
+    <string name="queue_song_add" formatted="false">%1s വരിയിലേക്ക് കൂട്ടിച്ചേർത്തു!</string>
     <string name="content_repeat">തിരഞ്ഞെടുത്ത ആവർത്തനം ഓൺ/ഓഫ് ചെയ്യുക</string>
     <string name="sleeptimer">നിദ്ര ടൈമർ</string>
     <string name="sleeptimer_cancel_desc">നിദ്ര ടൈമർ നിർത്തുക</string>
@@ -115,7 +115,7 @@
     <string name="purple">ധൂമ്രനൂൽ</string>
     <string name="ok">ശരി</string>
     <string name="songs">ഗാനങ്ങൾ</string>
-    <string name="folder_info">%1d ഗാനങ്ങൾ</string>
+    <string name="folder_info" formatted="false">%1d ഗാനങ്ങൾ</string>
     <string name="sorting_pref_date_added">അവസാനം ചേർത്തത്</string>
     <string name="content_play">കളിക്കുക/താൽക്കാലികമായി നിർത്തുക</string>
     <string name="content_skip_next">അടുത്തതിലേക്ക് പോകുക</string>
@@ -137,17 +137,17 @@
     <string name="favorites_save_time">പാട്ടിന്റെ സ്ഥാനം സംരക്ഷിക്കുക</string>
     <string name="error_no_music">ആദ്യം കുറച്ച് സംഗീതം ചേർക്കുക.</string>
     <string name="shuffle_sa">തിരഞ്ഞെടുത്ത ആൽബം കലക്കുക</string>
-    <string name="favorites_clear">എല്ലാ പ്രിയപ്പെട്ടവയും മായ്‌ക്കണോ\?</string>
+    <string name="favorites_clear">എല്ലാ പ്രിയപ്പെട്ടവയും മായ്‌ക്കണോ?</string>
     <string name="open_git_pref_summary">കൂടുതൽ വിവരങ്ങൾക്ക് പദ്ധതി വെബ്‌പേജ് തുറക്കുക :)</string>
     <string name="error_no_favorites">ആദ്യം കുറച്ച് പ്രിയപ്പെട്ടവ ചേർക്കുക.</string>
-    <string name="sleeptimer_enabled">%1s-ന് ശേഷം പിന്നണ്ണി നിർത്തുക</string>
+    <string name="sleeptimer_enabled" formatted="false">%1s-ന് ശേഷം പിന്നണ്ണി നിർത്തുക</string>
     <string name="repeat_disabled">ആവർത്തിക്കുന്നത് നിർത്തുക.</string>
     <string name="confirm_ask_pref_title">സ്ഥിരീകരണ സന്ദേശങ്ങൾ</string>
     <string name="locale_chinese_t">ചൈനീസ് (പാരമ്പര്യമായ)</string>
     <string name="content_skip_prev">മുമ്പത്തേതിലേക്ക് പോകുക</string>
     <string name="error_no_browser">ആദ്യം ഒരു വെബ് ബ്രൗസർ ഇൻസ്റ്റാൾ ചെയ്യുക.</string>
     <string name="continue_on_end_desc">പിന്നണ്ണി തുടരണോ അതോ പൂർത്തിയാകുമ്പോൾ താൽക്കാലികമായി നിർത്തണോ എന്ന് തിരഞ്ഞെടുക്കുക</string>
-    <string name="sorting_pref_reset_confirm">അടുക്കൽ മുൻഗണനകൾ പുനഃസജ്ജമാക്കണോ\?</string>
+    <string name="sorting_pref_reset_confirm">അടുക്കൽ മുൻഗണനകൾ പുനഃസജ്ജമാക്കണോ?</string>
     <string name="sorting_pref_reset_sum">ആൽബങ്ങൾക്കും ഫോൾഡറുകൾക്കും ബാധകമാണ്</string>
     <string name="open_details_fragment">ആർട്ടിസ്റ്റ്/ഫോൾഡറിന്റെ വിശദാംശങ്ങൾ തുറക്കുക</string>
 </resources>

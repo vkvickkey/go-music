@@ -8,6 +8,7 @@ import com.iven.musicplayergo.models.Album
 import com.iven.musicplayergo.models.Music
 import com.iven.musicplayergo.player.MediaPlayerHolder
 import com.iven.musicplayergo.ui.UIControlInterface
+import java.util.regex.Pattern
 
 
 object MusicUtils {
@@ -142,4 +143,14 @@ object MusicUtils {
 
     @JvmStatic
     fun musicListContains(song: Music?, filter: Set<String>) = filter.contains(song?.artist) || filter.contains(song?.album) || filter.contains(song?.relativePath)
+
+    @JvmStatic
+    fun getNumeric(fileName: String): Int {
+        val p = Pattern.compile("\\d+")
+        val m = p.matcher(fileName)
+        while (m.find()) {
+            return m.group().toInt()
+        }
+        return 0
+    }
 }

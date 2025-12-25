@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ok">හරි</string>
+    <string name="cancel">අවලංගු කරන්න</string>
+    <string name="yes">ඔව්</string>
+    <string name="no">නැත</string>
+    <string name="on_close_activity">නැවත ධාවනය නතර කරන්නද?</string>
+    <string name="queue_songs_clear">පෝලිම හිස් කරන්නද?</string>
+    <string name="favorites_clear">සියලු ප්‍රියතමයන් හිස් කරන්නද?</string>
+    <string name="favorite_remove" formatted="false">ප්‍රියතමයන් වෙතින් %1s (%2s) මකන්නද?</string>
+    <string name="artists">කලාකරුවන්</string>
+    <string name="songs">ගීත</string>
+    <string name="folders">ෆෝල්ඩර</string>
+    <string name="artist_info" formatted="false">%1d ඇල්බම, %2d ගීත</string>
+    <string name="folder_info" formatted="false">%1d ගීත</string>
+    <string name="sorting_pref">වර්ග කිරීම</string>
+    <string name="sorting_pref_default">පෙරනිමි</string>
+    <string name="sorting_pref_track">ධාවන අංකයෙන් ↓</string>
+    <string name="sorting_pref_track_inv">ධාවන අංකයෙන් ↑</string>
+    <string name="shuffle_am">සියලුම ගීත කලවම් කරන්න</string>
+    <string name="shuffle_sa">තෝරාගත් ඇල්බමය කලවම් කරන්න</string>
+    <string name="queue_add">පෝලිමට එක් කරන්න</string>
+    <string name="favorite_add">ප්‍රියතමයන්ට එක් කරන්න</string>
+    <string name="filter_popup_title">සඟවන්න</string>
+    <string name="queue">පෝලිම</string>
+    <string name="queue_song_add" formatted="false">%1s පෝලිමට එක් කරන ලදී!</string>
+    <string name="queue_song_remove">පෝලිමෙන් %1s ඉවත් කරන්නද?</string>
+    <string name="favorites">ප්‍රියතමයන්</string>
+    <string name="favorite_added" formatted="false">%1s (%2s) ප්‍රියතමයන්ට එක් කරන ලදී</string>
+    <string name="error_no_favorites">පළමුව ප්‍රියතමයන් කිහිපයක් එක් කරන්න.</string>
+    <string name="error_no_music">කරුණාකර පළමුව සංගීතය එක් කරන්න.</string>
+    <string name="error_not_ready">සංගීත පුස්තකාලය පැටවීමට නොහැකි විය! :( SD පත ඉවත් කිරීමෙන් Android MediaStore දත්ත සමුදාය නැවත ගොඩනඟයි. කරුණාකර පසුව නැවත උත්සාහ කරන්න.</string>
+    <string name="error_unknown_unsupported">යමක් වැරදී ඇත! :( ආකෘතියට සහය නොදක්වයි, නැතහොත් ෆෝල්ඩරය ප්‍රවේශ විය නොහැක (යෙදුමේ වරදක් නොවේ!).</string>
+    <string name="error_no_browser">කරුණාකර පළමුව වෙබ් බ්‍රව්සරයක් ස්ථාපනය කරන්න.</string>
+    <string name="error_bad_id">කරුණාකර පළමුව ගීතයක් වාදනය කරන්න.</string>
+    <string name="error_no_queue">පෝලිමේ ගීත නොමැත.</string>
+    <string name="perm_rationale">සංගීතය වාදනය කිරීම සඳහා Music Player GO වෙත ඔබගේ ගොනු වෙත ප්‍රවේශය ලබා දෙන්න.</string>
+    <string name="repeat_enabled">තනි පුනරාවර්තනය ක්‍රියාත්මකයි.</string>
+    <string name="repeat_loop_enabled">∞ පුනරාවර්තනය ක්‍රියාත්මකයි.</string>
+    <string name="repeat_disabled">∞ පුනරාවර්තනය අක්‍රියයි.</string>
+    <string name="settings">සැකසීම්</string>
+    <string name="category_general">සාමාන්‍ය</string>
+    <string name="open_git_pref_summary">වැඩි විස්තර සඳහා ව්‍යාපෘති වෙබ් පිටුව විවෘත කරන්න :)</string>
+    <string name="theme_pref_title">තේමාව</string>
+    <string name="theme_pref_light_title">ආලෝකය</string>
+    <string name="theme_pref_dark_title">අඳුරු</string>
+    <string name="theme_pref_auto_title">පද්ධතිය</string>
+    <string name="accent_pref_title">උච්චාරණය</string>
+    <string name="active_fragments_pref_title">සක්‍රිය ටැබ්</string>
+    <string name="precise_volume_pref_title">නිරවද්‍ය ශබ්ද පාලනය</string>
+    <string name="focus_pref_title">ශ්‍රව්‍ය අවධානය කළමනාකරණය</string>
+    <string name="headset_pref_title">හෙඩ්සෙට් ප්ලග් කළමනාකරණය</string>
+    <string name="filter_pref_title">පෙරහන්</string>
+    <string name="notification_actions_repeat">අමතර දැනුම්දීම් ක්‍රියා</string>
+    <string name="fast_seeking_pref_summary">වේගයෙන් ඉදිරියට/ආපස්සට පියවර (තත්පර)</string>
+    <string name="fast_seeking_pref_title">වේගයෙන් සෙවීම</string>
+    <string name="song_visual_pref_fn_title">ගොනු නම</string>
+    <string name="song_visual_pref_tl_title">මාතෘකාව</string>
+    <string name="song_visual_pref_title">ගීත දෘශ්‍යකරණය</string>
+    <string name="on_list_ended_pref_continue_title">දිගටම කරගෙන යන්න</string>
+    <string name="on_list_ended_pref_stop_title">නවත්වන්න</string>
+    <string name="covers_pref_title">කාවැද්දූ ඇල්බම කවර</string>
+    <string name="error_list_ended">ලැයිස්තුව අවසන් විය.</string>
+    <string name="equalizer_v">අවට ශබ්දය</string>
+    <string name="equalizer_bb">බාස් වැඩි කිරීම</string>
+    <string name="equalizer">සමකය</string>
+    <string name="albums">ඇල්බම</string>
+    <string name="sorting_pref_album">ඇල්බමය A-Z</string>
+    <string name="sorting_pref_album_inv">ඇල්බමය Z-A</string>
+    <string name="content_playback_speed">නැවත ධාවනය කිරීමේ වේගය</string>
+    <string name="speed_3">සාමාන්‍ය</string>
+    <string name="content_skip_prev">පෙර එකට යන්න</string>
+    <string name="content_play">වාදනය/විරාමය</string>
+    <string name="content_skip_next">ඊළඟට යන්න</string>
+    <string name="content_repeat">තෝරාගත් පුනරාවර්තනය සක්‍රිය/අක්‍රිය කරන්න</string>
+    <string name="open_details_fragment">කලාකරු/ෆෝල්ඩර විස්තර විවෘත කරන්න</string>
+    <string name="playback_pref_summary_off">එක ගීතයක් පමණි</string>
+    <string name="playback_pref_summary_on">තබා ගන්න</string>
+    <string name="sorting_pref_artist">කලාකරු A-Z</string>
+    <string name="delete">මකන්න</string>
+    <string name="on_list_ended_pref_title">ලැයිස්තුවක් අවසන් වූ විට…</string>
+    <string name="favorites_save_time">ගීතයේ පිහිටීම සුරකින්න</string>
+    <string name="sorting_pref_date_added">අവസാനമായി එක් කළ</string>
+    <string name="sorting_pref_date_added_inv">පළමුව එක් කළ</string>
+    <string name="sorting_pref_artist_inv">කලාකරු Z-A</string>
+    <string name="anim_pref_title">සජීවිකරණ</string>
+    <string name="playback_pref_title">තෝරාගත් නැවත ධාවනය කිරීමේ වේගය</string>
+</resources>

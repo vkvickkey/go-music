@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ok">אישור</string>
+    <string name="cancel">ביטול</string>
+    <string name="yes">כן</string>
+    <string name="no">לא</string>
+    <string name="on_close_activity">לעצור את הנגינה?</string>
+    <string name="queue_songs_clear">לנקות את התור?</string>
+    <string name="favorites_clear">לנקות את המועדפים?</string>
+    <string name="favorite_remove" formatted="false">להסיר את %1s (%2s) מהמועדפים?</string>
+    <string name="artists">אמנים</string>
+    <string name="songs">שירים</string>
+    <string name="folders">תיקיות</string>
+    <string name="artist_info" formatted="false">%1d אלבומים, %2d שירים</string>
+    <string name="folder_info" formatted="false">%1d שירים</string>
+    <string name="sorting_pref">מיון</string>
+    <string name="sorting_pref_default">ברירת מחדל</string>
+    <string name="sorting_pref_track">לפי רצועה ↓</string>
+    <string name="sorting_pref_track_inv">לפי רצועה ↑</string>
+    <string name="shuffle_am">ערבב את כל השירים</string>
+    <string name="shuffle_sa">ערבב את האלבום הנבחר</string>
+    <string name="queue_add">הוסף לתור</string>
+    <string name="favorite_add">הוסף למועדפים</string>
+    <string name="filter_popup_title">הסתר</string>
+    <string name="queue">תור</string>
+    <string name="queue_song_add" formatted="false">%1s נוסף לתור!</string>
+    <string name="queue_song_remove" formatted="false">להסיר את %1s מהתור?</string>
+    <string name="favorites">מועדפים</string>
+    <string name="favorite_added" formatted="false">%1s (%2s) נוסף למועדפים</string>
+    <string name="favorites_save_time">שמור מיקום שיר</string>
+    <string name="albums">אלבומים</string>
+    <string name="equalizer">אקולייזר</string>
+    <string name="equalizer_bb">הגברת בס</string>
+    <string name="equalizer_v">צליל סראונד</string>
+    <string name="error_list_ended">הגעת לסוף הרשימה.</string>
+    <string name="covers_pref_title">עטיפות אלבומים משובצות</string>
+    <string name="on_list_ended_pref_title">כאשר רשימה מסתיימת…</string>
+    <string name="on_list_ended_pref_stop_title">עצור</string>
+    <string name="on_list_ended_pref_continue_title">המשך</string>
+    <string name="song_visual_pref_title">הדמיית שיר</string>
+    <string name="song_visual_pref_tl_title">כותרת</string>
+    <string name="song_visual_pref_fn_title">שם קובץ</string>
+    <string name="fast_seeking_pref_title">חיפוש מהיר</string>
+    <string name="fast_seeking_pref_summary">דילוג קדימה/אחורה (בשניות)</string>
+    <string name="notification_actions_repeat">פעולות נוספות בהתראות</string>
+    <string name="filter_pref_title">מסננים</string>
+    <string name="headset_pref_title">חיבור אוזניות</string>
+    <string name="focus_pref_title">ניהול מיקוד שמע</string>
+    <string name="precise_volume_pref_title">בקרת עוצמת קול מדויקת</string>
+    <string name="active_fragments_pref_title">כרטיסיות פעילות</string>
+    <string name="accent_pref_title">צבע הדגשה</string>
+    <string name="theme_pref_auto_title">מערכת</string>
+    <string name="theme_pref_dark_title">כהה</string>
+    <string name="theme_pref_light_title">בהירה</string>
+    <string name="theme_pref_title">ערכת נושא</string>
+    <string name="open_git_pref_summary">פתח את דף האינטרנט של הפרויקט למידע נוסף :)</string>
+    <string name="category_general">כללי</string>
+    <string name="settings">הגדרות</string>
+    <string name="repeat_disabled">חזרה ∞ כבויה.</string>
+    <string name="repeat_loop_enabled">חזרה ∞ מופעלת.</string>
+    <string name="repeat_enabled">חזרה על שיר אחד מופעלת.</string>
+    <string name="perm_rationale">Music Player GO דורש גישה לקבצים שלך כדי לנגן מוזיקה.</string>
+    <string name="error_fs_not_allowed_sum">שגיאה! השבת את מיטוב הסוללה עבור MPGO</string>
+    <string name="error_fs_not_allowed">משהו השתבש :( שקול להשבית את מיטוב הסוללה בהגדרות המערכת: יישומים &gt; כל היישומים &gt; Music Player GO &gt; סוללה &gt; ללא הגבלה, מכיוון שזה עלול לגרום לעצירת שירות נגן המדיה.</string>
+    <string name="error_unknown_unsupported">משהו השתבש! :( אולי הפורמט הנבחר אינו נתמך, או שהתיקייה אינה נגישה (לא באשמת האפליקציה!).</string>
+    <string name="error_not_ready">לא ניתן לטעון את ספריית המוזיקה! :( ניתוק כרטיס ה־SD לעיתים מאלץ את MediaStore של Android לבנות מחדש את מסד הנתונים שלו. נסה שוב מאוחר יותר.</string>
+    <string name="error_no_music">הוסף קודם קצת מוזיקה.</string>
+    <string name="error_bad_id">נגן קודם שיר.</string>
+    <string name="error_no_browser">לא נמצא דפדפן אינטרנט.</string>
+    <string name="error_no_favorites">הוסף קודם שירים מועדפים.</string>
+    <string name="error_no_queue">אין שירים בתור.</string>
+    <string name="delete">מחק</string>
+    <string name="sorting_pref_album">לפי אלבום א-ת</string>
+    <string name="sorting_pref_album_inv">לפי אלבום ת-א</string>
+    <string name="sorting_pref_artist">לפי אמן א-ת</string>
+    <string name="sorting_pref_artist_inv">לפי אמן ת-א</string>
+    <string name="sorting_pref_date_added">האחרונים שנוספו</string>
+    <string name="sorting_pref_date_added_inv">הראשונים שנוספו</string>
+    <string name="anim_pref_title">הנפשות</string>
+    <string name="content_playback_speed">מהירות ניגון</string>
+    <string name="speed_3">רגילה</string>
+    <string name="playback_pref_title">מהירות ניגון נבחרת</string>
+    <string name="playback_pref_summary_off">שיר אחד בלבד</string>
+    <string name="playback_pref_summary_on">שמור</string>
+    <string name="content_skip_prev">דלג לרצועה הקודמת</string>
+    <string name="content_play">נגן/השהה</string>
+    <string name="content_skip_next">דלג לרצועה הבאה</string>
+    <string name="content_repeat">הפעל/השבת אפשרויות חזרה</string>
+    <string name="open_details_fragment">פתח פרטי אמן/תיקיה</string>
+</resources>

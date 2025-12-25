@@ -32,7 +32,7 @@
     <string name="queue_add">ଏନକ୍ୟୁ</string>
     <string name="favorite_add">ପ୍ରିୟ</string>
     <string name="favorites">ପସନ୍ଦ</string>
-    <string name="favorite_added">%1s (%2s) ପସନ୍ଦିତ</string>
+    <string name="favorite_added" formatted="false">%1s (%2s) ପସନ୍ଦିତ</string>
     <string name="filter_popup_title">ଲୁଚାନ୍ତୁ</string>
     <string name="ok">ଠିକ୍ ଅଛି</string>
     <string name="cancel">ବାତିଲ୍ କରନ୍ତୁ</string>
@@ -42,13 +42,13 @@
     <string name="on_close_activity">ପ୍ଲେକ୍ ବନ୍ଦ କରନ୍ତୁ\?</string>
     <string name="queue_songs_clear">ଧାଡି ସଫା କରିବ କି\?</string>
     <string name="artists">କଳାକାରମାନେ</string>
-    <string name="favorite_remove">ପସନ୍ଦଗୁଡିକ ରୁ %1s (%2s) ବିଲୋପ କରନ୍ତୁ\?</string>
+    <string name="favorite_remove" formatted="false">ପସନ୍ଦଗୁଡିକ ରୁ %1s (%2s) ବିଲୋପ କରନ୍ତୁ\?</string>
     <string name="favorites_save_time">ଗୀତ ସ୍ଥିତିକୁ ସଞ୍ଚୟ କରନ୍ତୁ</string>
     <string name="sorting_pref_save">ଡିଫଲ୍ଟ ସର୍ଟିଂ ଭାବରେ ସେଟ୍ କରନ୍ତୁ\?</string>
     <string name="sorting_pref_reset">ଟ୍ରାକ୍ ସର୍ଟିଂ ପୁନଃସେଟ୍ କରନ୍ତୁ</string>
     <string name="sorting_pref_reset_sum">ଆଲବମ୍ ଏବଂ ଫୋଲ୍ଡର୍ ପାଇଁ ପ୍ରଯୁଜ୍ୟ</string>
     <string name="sorting_pref_reset_confirm">ସର୍ଟିଂ ପସନ୍ଦଗୁଡିକ ପୁନଃସେଟ୍ କରିବେ କି\?</string>
-    <string name="artist_info">%1d ଆଲବମ୍ , %2d ଗୀତ</string>
+    <string name="artist_info" formatted="false">%1d ଆଲବମ୍ , %2d ଗୀତ</string>
     <string name="sorting_pref_artist">କଳାକାର A-Z ଦ୍ୱାରା</string>
     <string name="sorting_pref_album">ଆଲବମ୍ A-Z ଦ୍ୱାରା</string>
     <string name="shuffle_am">ସମସ୍ତ ଗୀତକୁ ଶଫଲ୍ କରନ୍ତୁ</string>

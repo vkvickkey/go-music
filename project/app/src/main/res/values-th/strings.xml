@@ -6,11 +6,11 @@
     <string name="on_close_activity">คุณต้องการหยุดเล่นหรือไม่?</string>
     <string name="queue_songs_clear">คิวจะถูกล้าง ต่อหรือไม่?</string>
     <string name="favorites_clear">เพลงที่รักจะถูกล้าง ต่อหรือไม่?</string>
-    <string name="favorite_remove">%1s (%2s) จะถูกลบจากเพลงที่รัก ต่อหรือไม่?</string>
+    <string name="favorite_remove" formatted="false">%1s (%2s) จะถูกลบจากเพลงที่รัก ต่อหรือไม่?</string>
     <string name="artists">ศิลปิน</string>
     <string name="songs">เพลง</string>
     <string name="folders">โฟลเดอร์</string>
-    <string name="artist_info">%1d&#160;ยอัลบั้มย,&#160;%2d&#160; ยเพลง</string>
+    <string name="artist_info" formatted="false">%1d&#160;ยอัลบั้มย,&#160;%2d&#160; ยเพลง</string>
     <string name="folder_info">%1d&#160;ยเพลง</string>
     <string name="sorting_pref">การเรียงลำดับ</string>
     <string name="sorting_pref_default">ค่าเริ่มต้น</string>
@@ -25,7 +25,7 @@
     <string name="queue_song_add">%1s เพิ่มลงในคิวแล้ว!!</string>
     <string name="queue_song_remove">%1s จะถูกลบออกจากคิว ต่อหรือไม่?</string>
     <string name="favorites">เพลงที่ชอบ</string>
-    <string name="favorite_added">%1s (%2s) เพิ่มในเพลงที่รัก</string>
+    <string name="favorite_added" formatted="false">%1s (%2s) เพิ่มในเพลงที่รัก</string>
     <string name="error_no_favorites">ไม่พบเพลงที่รัก!</string>
     <string name="error_no_music">ไม่พบเพลง :(</string>
     <string name="error_not_ready">เกิดปัญหาขณะโหลดคลังเพลง! :( นี่อาจเป็นเพราะการ์ด SD ถูกยกเลิกการเมานท์บังคับให้ MediaStore ของ Android สร้างเร็กคอร์ดฐานข้อมูลขึ้นใหม่วิธีแก้ไข: ลองอีกครั้งในภายหลัง</string>

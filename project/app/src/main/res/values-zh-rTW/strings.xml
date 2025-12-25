@@ -8,7 +8,7 @@
     <string name="on_close_activity">要停止播放嗎？</string>
     <string name="queue_songs_clear">要清除佇列嗎？</string>
     <string name="favorites_clear">清除所有最愛項目？</string>
-    <string name="favorite_remove">從最愛中刪除「%1s (%2s)」？</string>
+    <string name="favorite_remove" formatted="false">從最愛中刪除「%1s (%2s)」？</string>
     <string name="favorites_save_time">儲存曲目段落</string>
     <string name="sorting_pref_save">要設為預設排序方式嗎？</string>
     <string name="sorting_pref_reset">重設排序</string>
@@ -23,7 +23,7 @@
     <string name="equalizer_presets">設定檔</string>
     <string name="equalizer_bb">低音增強</string>
     <string name="equalizer_v">環繞音效</string>
-    <string name="artist_info">%1d 專輯，%2d 曲目</string>
+    <string name="artist_info" formatted="false">%1d 專輯，%2d 曲目</string>
     <string name="folder_info">%1d 曲目</string>
     <string name="sorting_pref">排序</string>
     <string name="sorting_pref_default">預設</string>
@@ -46,7 +46,7 @@
     <string name="queue_song_add">已將「%1s」新增至佇列。</string>
     <string name="queue_song_remove">從佇列中刪除「%1s」？</string>
     <string name="favorites">最愛</string>
-    <string name="favorite_added">已將「%1s (%2s)」加入至最愛。</string>
+    <string name="favorite_added" formatted="false">已將「%1s (%2s)」加入至最愛。</string>
     <string name="content_playback_speed">播放速度</string>
     <string name="speed_3">標準</string>
     <string name="sleeptimer">休眠計時</string>
@@ -115,7 +115,7 @@
     <string name="locale_japanese">日文</string>
     <string name="locale_korean">韓文</string>
     <string name="locale_kurdish">庫爾德</string>
-    <string name="locale_lituanian">立陶宛</string>
+    <string>立陶宛</string>
     <string name="locale_malayalam">馬拉雅拉姆</string>
     <string name="locale_nepali">尼泊爾</string>
     <string name="locale_norwegian_b">挪威 (巴克摩)</string>

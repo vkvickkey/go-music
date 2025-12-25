@@ -5,7 +5,7 @@
     <string name="error_bad_id">Спочатку відтворіть пісню.</string>
     <string name="error_no_browser">Спочатку встановіть браузер.</string>
     <string name="perm_rationale">Надайте музичному програвачу GO доступ до файлів для відтворення музики.</string>
-    <string name="artist_info">%1d Aльбомів, %2d Пісень</string>
+    <string name="artist_info" formatted="false">%1d Aльбомів, %2d Пісень</string>
     <string name="yes">так</string>
     <string name="no">ні</string>
     <string name="repeat_disabled">∞ повторення вимкнено.</string>
@@ -19,9 +19,9 @@
     <string name="error_no_favorites">Спочатку додайте обране.</string>
     <string name="error_fs_not_allowed_sum">Помилка! Вимкніть оптимізацію акумулятора для MPGO</string>
     <string name="error_fs_not_allowed">Щось пішло не так! :( Розгляньте можливість вимкнення оптимізації акумулятора в налаштуваннях системи: Програми &gt; Усі програми &gt; Music Player GO &gt; Акумулятор &gt; Не обмежено, оскільки це може призвести до зупинки служби медіапрогравача.</string>
-    <string name="favorite_added">%1s (%2s) додано в обране</string>
+    <string name="favorite_added" formatted="false">%1s (%2s) додано в обране</string>
     <string name="favorites">Обране</string>
-    <string name="queue_song_remove">Прибрати %1s з черги\?</string>
+    <string name="queue_song_remove">Прибрати %1s з черги?</string>
     <string name="queue_song_add">%1s додана в чергу!</string>
     <string name="queue">Черга</string>
     <string name="filter_popup_title">Сховати</string>
@@ -41,10 +41,10 @@
     <string name="songs">Пісні</string>
     <string name="albums">Альбоми</string>
     <string name="artists">Виконавці</string>
-    <string name="favorite_remove">Видалити %1s (%2s) з обраного\?</string>
-    <string name="favorites_clear">Очистити всі обрані\?</string>
-    <string name="queue_songs_clear">Очистити чергу\?</string>
-    <string name="on_close_activity">Зупинити відтворення\?</string>
+    <string name="favorite_remove" formatted="false">Видалити %1s (%2s) з обраного?</string>
+    <string name="favorites_clear">Очистити всі обрані?</string>
+    <string name="queue_songs_clear">Очистити чергу?</string>
+    <string name="on_close_activity">Зупинити відтворення?</string>
     <string name="playback_pref_summary_on">Утримувати</string>
     <string name="playback_pref_summary_off">Тільки одна пісня</string>
     <string name="playback_pref_title">Вибрана швидкість відтворення</string>
@@ -156,7 +156,7 @@
     <string name="orange">Жовтогарячий</string>
     <string name="deep_orange">Насичений жовтогарячий</string>
     <string name="brown">Коричневий</string>
-    <string name="filters_clear">Фільтри будуть очищені. Продовжити\?</string>
+    <string name="filters_clear">Фільтри будуть очищені. Продовжити?</string>
     <string name="confirm_ask_pref_title">Повідомлення підтвердження</string>
     <string name="confirm_ask_pref_sum">Запитувати підтвердження, перш ніж щось робити</string>
     <string name="continue_on_end_desc">Вкажіть продовжувати чи призупиняти відтворення після завершення</string>
@@ -173,10 +173,10 @@
     <string name="eq_pref_sum">Примусове використання вбудованого еквалайзера</string>
     <string name="locale_finnish">Фінська</string>
     <string name="rotation_pref_title">Блокування обертання</string>
-    <string name="sorting_pref_save">Налаштувати типовим сортуванням\?</string>
+    <string name="sorting_pref_save">Налаштувати типовим сортуванням?</string>
     <string name="sorting_pref_reset_neutral">Припинити запитувати</string>
     <string name="sorting_pref_reset_sum">Застосовується до альбомів і тек</string>
-    <string name="sorting_pref_reset_confirm">Налаштування сортування буде скинуто. Продовжити\?</string>
+    <string name="sorting_pref_reset_confirm">Налаштування сортування буде скинуто. Продовжити?</string>
     <string name="sorting_pref_reset">Скинути сортування доріжок</string>
     <string name="locale_malayalam">Малаялам</string>
     <string name="locale_azerbaijani">Азербайджанська</string>

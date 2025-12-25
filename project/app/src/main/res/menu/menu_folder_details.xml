@@ -64,27 +64,67 @@
                     app:showAsAction="never" />
 
                 <item
+                    android:id="@+id/track_sorting"
+                    android:orderInCategory="3"
+                    android:title="@string/sorting_pref_track"
+                    app:showAsAction="never" />
+
+                <item
+                    android:id="@+id/track_sorting_inv"
+                    android:orderInCategory="4"
+                    android:title="@string/sorting_pref_track_inv"
+                    app:showAsAction="never" />
+
+                <item
                     android:id="@+id/date_added_sorting"
-                    android:orderInCategory="6"
+                    android:orderInCategory="5"
                     android:title="@string/sorting_pref_date_added"
                     app:showAsAction="never" />
 
                 <item
                     android:id="@+id/date_added_sorting_inv"
-                    android:orderInCategory="7"
+                    android:orderInCategory="6"
                     android:title="@string/sorting_pref_date_added_inv"
                     app:showAsAction="never" />
 
                 <item
                     android:id="@+id/artist_sorting"
-                    android:orderInCategory="8"
+                    android:orderInCategory="7"
                     android:title="@string/sorting_pref_artist"
                     app:showAsAction="never" />
 
                 <item
                     android:id="@+id/artist_sorting_inv"
-                    android:orderInCategory="9"
+                    android:orderInCategory="8"
                     android:title="@string/sorting_pref_artist_inv"
+                    app:showAsAction="never" />
+
+                <item
+                    android:id="@+id/album_sorting"
+                    android:orderInCategory="9"
+                    android:title="@string/sorting_pref_album"
+                    app:showAsAction="never" />
+
+                <item
+                    android:id="@+id/album_sorting_inv"
+                    android:orderInCategory="10"
+                    android:title="@string/sorting_pref_album_inv"
+                    app:showAsAction="never" />
+                <item
+                    android:id="@+id/numeric_sorting"
+                    android:orderInCategory="11"
+                    android:title="@string/sorting_pref_numeric"
+                    app:showAsAction="never" />
+                <item
+                    android:id="@+id/numeric_sorting_inv"
+                    android:orderInCategory="12"
+                    android:title="@string/sorting_pref_numeric_inv"
+                    app:showAsAction="never" />
+
+                <item
+                    android:id="@+id/filename_sorting"
+                    android:orderInCategory="13"
+                    android:title="@string/sorting_pref_filename"
                     app:showAsAction="never" />
             </menu>
         </item>

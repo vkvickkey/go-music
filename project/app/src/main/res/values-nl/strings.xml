@@ -5,8 +5,8 @@
     <string name="yes">Ja</string>
     <string name="no">Nee</string>
     <string name="artists">Artiesten</string>
-    <string name="artist_info">%1d albums, %2d nummers</string>
-    <string name="folder_info">%1d nummers</string>
+    <string name="artist_info" formatted="false">%1d albums, %2d nummers</string>
+    <string name="folder_info" formatted="false">%1d nummers</string>
     <string name="songs">Nummers</string>
     <string name="sorting_pref">Sorteren</string>
     <string name="sorting_pref_track">Op volgnummer ↓</string>
@@ -16,14 +16,14 @@
     <string name="folders">Mappen</string>
     <string name="queue">Wachtrij</string>
     <string name="queue_add">Toevoegen aan wachtrij</string>
-    <string name="queue_song_add">%1s is toegevoegd aan de wachtrij!</string>
-    <string name="queue_song_remove">Verwijder %1s uit de wachtrij\?</string>
-    <string name="queue_songs_clear">Wachtrij leegmaken\?</string>
+    <string name="queue_song_add" formatted="false">%1s is toegevoegd aan de wachtrij!</string>
+    <string name="queue_song_remove">Verwijder %1s uit de wachtrij?</string>
+    <string name="queue_songs_clear">Wachtrij leegmaken?</string>
     <string name="error_no_queue">Er staan geen nummers in de wachtrij.</string>
     <string name="favorites">Favorieten</string>
-    <string name="favorite_added">%1s (%2s) is toegevoegd aan je favorieten</string>
-    <string name="favorite_remove">Verwijder %1s (%2s) uit je favorieten\?</string>
-    <string name="favorites_clear">Alle favorieten wissen\?</string>
+    <string name="favorite_added" formatted="false">%1s (%2s) is toegevoegd aan je favorieten</string>
+    <string name="favorite_remove" formatted="false">Verwijder %1s (%2s) uit je favorieten?</string>
+    <string name="favorites_clear">Alle favorieten wissen?</string>
     <string name="favorite_add">Toevoegen aan favorieten</string>
     <string name="error_no_favorites">Voeg eerst favorieten toe.</string>
     <string name="perm_rationale">Geef Music Player GO toegang tot je bestanden om muziek af te spelen.</string>
@@ -33,7 +33,7 @@
     <string name="error_unknown_unsupported">Er is iets misgegaan! :( Het gekozen bestandstype wordt mogelijk niet ondersteund of de map is ontoegankelijk (wat niet de schuld van de app is!).</string>
     <string name="error_fs_not_allowed">Er ging iets mis! :( Overweeg batterij-optimalisatie uit te zetten in de systeeminstellingen: Apps &gt; Alle apps &gt; Music Player GO &gt; Batterij &gt; Onbeperkt, omdat dit ertoe kan leiden dat de mediaspelerservice stopt.</string>
     <string name="error_fs_not_allowed_sum">Fout! Zet batterijbesparing uit voor MPGO</string>
-    <string name="on_close_activity">Afspelen Stoppen\?</string>
+    <string name="on_close_activity">Afspelen Stoppen?</string>
     <string name="repeat_enabled">Eenmaal herhalen ingeschakeld.</string>
     <string name="repeat_loop_enabled">∞ herhalen ingeschakeld.</string>
     <string name="repeat_disabled">∞ herhalen uitgeschakeld.</string>
@@ -94,7 +94,7 @@
     <string name="purple">Paars</string>
     <string name="filters_error">Fout! Kan verborgen artiesten/mappen/albums niet openen!</string>
     <string name="indigo">Indigo</string>
-    <string name="sleeptimer_enabled">Stop afspelen %1s na</string>
+    <string name="sleeptimer_enabled" formatted="false">Stop afspelen %1s na</string>
     <string name="blue">Blauw</string>
     <string name="locale_pref_title">Taal</string>
     <string name="locale_belarusian">Wit-Russisch</string>
@@ -162,21 +162,21 @@
     <string name="locale_romanian">Roemeens</string>
     <string name="locale_turkish">Turks</string>
     <string name="locale_urdu">Urdu (Pakistan)</string>
-    <string name="filters_clear">Filters wissen\?</string>
+    <string name="filters_clear">Filters wissen?</string>
     <string name="confirm_ask_pref_sum">Vraag om bevestiging voordat iets verandert</string>
     <string name="cyan">Cyaan</string>
     <string name="locale_azerbaijani">Azerbeidzjaans</string>
     <string name="locale_malayalam">Malayalam</string>
     <string name="eq_pref_title">Ingebouwde equalizer</string>
     <string name="rotation_pref_title">Rotatie vergrendelen</string>
-    <string name="sorting_pref_save">Instellen als standaard sortering\?</string>
+    <string name="sorting_pref_save">Instellen als standaard sortering?</string>
     <string name="sorting_pref_reset_sum">Geldt voor albums en mappen</string>
     <string name="sorting_pref_reset_neutral">Stop met vragen</string>
     <string name="error_builtin_eq">Er is een fout opgetreden! Gebruik de systeem equalizer (als deze bestaat)!</string>
     <string name="error_sys_eq">Systeem equalizer niet beschikbaar!</string>
     <string name="category_audio">Audio</string>
     <string name="sorting_pref_reset">Tracksortering opnieuw instellen</string>
-    <string name="sorting_pref_reset_confirm">Sorteervoorkeuren opnieuw instellen\?</string>
+    <string name="sorting_pref_reset_confirm">Sorteervoorkeuren opnieuw instellen?</string>
     <string name="locale_finnish">Fins</string>
     <string name="category_ui">Gebruikersinterface</string>
     <string name="locale_punjabi">Punjabi</string>

@@ -16,12 +16,13 @@ object GoConstants {
     const val SETTINGS_TAB = "SETTINGS_TAB"
 
     val DEFAULT_ACTIVE_FRAGMENTS =
-        listOf(ARTISTS_TAB, ALBUM_TAB, SONGS_TAB, FOLDERS_TAB, SETTINGS_TAB)
+        listOf(FOLDERS_TAB, SETTINGS_TAB)
 
     // launched by, used to determine which MusicContainerListFragment is instantiated by the ViewPager
     const val ARTIST_VIEW = "0"
     const val ALBUM_VIEW = "1"
     const val FOLDER_VIEW = "2"
+    const val TRACK_INDEX_FILE_NAME = "trackIndex"
 
     const val RESTORE_FRAGMENT = "RESTORE_FRAGMENT"
 
@@ -46,6 +47,9 @@ object GoConstants {
     const val ARTIST_SORTING_INV = 8
     const val ALBUM_SORTING = 9
     const val ALBUM_SORTING_INV = 10
+    const val NUMERIC_SORTING = 11
+    const val NUMERIC_SORTING_INV = 12
+    const val FILENAME_SORTING = 13
 
     // error tags
     const val TAG_NO_PERMISSION = "NO_PERMISSION"
