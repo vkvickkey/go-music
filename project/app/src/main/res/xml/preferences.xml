@@ -103,6 +103,11 @@
             app:key="@string/covers_pref"
             app:title="@string/covers_pref_title" />
 
+		<SwitchPreferenceCompat
+            app:defaultValue="false"
+            app:key="@string/covers_folder_pref"
+            app:title="@string/covers_folder_pref_title" />
+
         <SeekBarPreference
             android:defaultValue="10"
             android:key="@string/fast_seeking_pref"

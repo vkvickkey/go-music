@@ -88,6 +88,10 @@ class GoPreferences(context: Context) {
         get() = mPrefs.getBoolean("covers_pref", false)
         set(value) = mPrefs.edit { putBoolean("covers_pref", value) }
 
+    var isCoversInFolder: Boolean
+        get() = mPrefs.getBoolean("covers_folder_pref", false)
+        set(value) = mPrefs.edit { putBoolean("covers_folder_pref", value) }
+
     var songsVisualization
         get() = mPrefs.getString("song_visual_pref", GoConstants.FN)
         set(value) = mPrefs.edit { putString("song_visual_pref", value.toString()) }

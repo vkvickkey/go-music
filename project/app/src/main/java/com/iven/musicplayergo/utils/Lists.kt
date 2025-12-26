@@ -70,12 +70,20 @@ object Lists {
     }
 
     @JvmStatic
-    fun getSortedList(id: Int, list: MutableList<String>?) = when (id) {
+    fun getSortedList(id: Int, list: MutableList<String>?, isFolders: Boolean = false) = when (id) {
         GoConstants.ASCENDING_SORTING -> list?.apply {
-            Collections.sort(this, String.CASE_INSENSITIVE_ORDER)
+            if (isFolders) {
+                Collections.sort(this, NaturalOrderComparator())
+            } else {
+                Collections.sort(this, String.CASE_INSENSITIVE_ORDER)
+            }
         }
         GoConstants.DESCENDING_SORTING -> list?.apply {
-            Collections.sort(this, String.CASE_INSENSITIVE_ORDER)
+            if (isFolders) {
+                Collections.sort(this, NaturalOrderComparator())
+            } else {
+                Collections.sort(this, String.CASE_INSENSITIVE_ORDER)
+            }
         }?.asReversed()
         else -> list
     }

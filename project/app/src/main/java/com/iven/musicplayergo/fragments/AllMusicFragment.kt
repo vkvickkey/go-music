@@ -167,7 +167,7 @@ class AllMusicFragment : Fragment(), SearchView.OnQueryTextListener {
                 || it.itemId == R.id.descending_sorting || it.itemId == R.id.date_added_sorting
                 || it.itemId == R.id.date_added_sorting_inv || it.itemId == R.id.artist_sorting
                 || it.itemId == R.id.artist_sorting_inv || it.itemId == R.id.album_sorting
-                || it.itemId == R.id.album_sorting_inv) {
+                || it.itemId == R.id.album_sorting_inv || it.itemId == R.id.filename_sorting || it.itemId == R.id.filename_sorting_inv) {
 
                 mSorting = it.order
                 mAllMusic = Lists.getSortedMusicListForAllMusic(mSorting, mAllMusic)

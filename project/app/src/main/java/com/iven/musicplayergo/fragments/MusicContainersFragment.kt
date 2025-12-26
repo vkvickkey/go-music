@@ -56,6 +56,7 @@ class MusicContainersFragment : Fragment(),
 
     private val sLaunchedByArtistView get() = mLaunchedBy == GoConstants.ARTIST_VIEW
     private val sLaunchedByAlbumView get() = mLaunchedBy == GoConstants.ALBUM_VIEW
+	private val sLaunchedByFolderView get() = mLaunchedBy == GoConstants.FOLDER_VIEW
 
     private val sIsFastScrollerPopup get() = mSorting == GoConstants.ASCENDING_SORTING || mSorting == GoConstants.DESCENDING_SORTING
 
@@ -161,7 +162,8 @@ class MusicContainersFragment : Fragment(),
             GoConstants.FOLDER_VIEW ->
                 Lists.getSortedList(
                     mSorting,
-                    mMusicViewModel.deviceMusicByFolder?.keys?.toMutableList()
+                    mMusicViewModel.deviceMusicByFolder?.keys?.toMutableList(),
+					true
                 )
             else ->
                 Lists.getSortedListWithNull(
@@ -348,9 +350,14 @@ class MusicContainersFragment : Fragment(),
 
                 with(binding) {
 
-                    if (sLaunchedByAlbumView) {
+                    if (sLaunchedByAlbumView || (sLaunchedByFolderView && GoPreferences.getPrefsInstance().isCoversInFolder)) {
                         albumCover.background.alpha = Theming.getAlbumCoverAlpha(requireContext())
-                        mMusicViewModel.deviceMusicByAlbum?.get(item)?.first()?.albumId?.waitForCover(requireContext()) { bmp, error ->
+                        val song = if (sLaunchedByAlbumView) {
+                            mMusicViewModel.deviceMusicByAlbum?.get(item)?.first()
+                        } else {
+                            mMusicViewModel.deviceMusicByFolder?.get(item)?.first()
+                        }
+                        song?.albumId?.waitForCover(requireContext()) { bmp, error ->
                             albumCover.loadWithError(bmp, error, R.drawable.ic_music_note_cover_alt)
                         }
                     } else {

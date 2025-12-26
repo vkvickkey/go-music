@@ -159,6 +159,7 @@
     <string name="category_audio">Audio</string>
     <string name="category_ui">UI</string>
     <string name="covers_pref_title">Covers</string>
+    <string name="covers_folder_pref_title">Covers in folder view</string>
     <string name="error_bad_id">Bad ID</string>
     <string name="error_builtin_eq">Built-in EQ error</string>
     <string name="error_fs_not_allowed">Filesystem not allowed</string>
@@ -184,11 +185,12 @@
     <string name="sorting_pref_album_inv">Album inverted</string>
     <string name="sorting_pref_artist">Artist</string>
     <string name="sorting_pref_artist_inv">Artist inverted</string>
+    <string name="sorting_pref_filename">Filename</string>
+    <string name="sorting_pref_filename_inv">Filename inverted</string>
     <string name="theme_pref_black_title">Black theme</string>
     <string name="theme_pref_title">Theme</string>
     <string name="sorting_pref_numeric">Numeric</string>
     <string name="sorting_pref_numeric_inv">Numeric inverted</string>
-    <string name="sorting_pref_filename">Filename</string>
     <string name="theme_pref_black">Black</string>
     <string name="headset_pref">Headset</string>
     <string name="anim_pref">Animations</string>

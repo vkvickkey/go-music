@@ -11,17 +11,17 @@
     <!-- Formatted strings used in RVs items and other TextViews -->
     <string name="duration_artist_date_added">%1$s, %2$s, %3$s</string>
     <string name="duration_date_added">%1$s, %2$s</string>
-    <string name="rates">%1$d&#160;kHz,&#160;%2$d&#160;kbps</string>
-    <string name="artist_and_album">%1$s&#160;/&#160;%2$s</string>
-    <string name="track_song">&lt;b>%1$d&lt;/b>&#160;-&#160;%2$s</string>
-    <string name="year_and_duration">%1$s&#160;-&#160;%2$s</string>
-    <string name="favorite_subtitle">&lt;b>%1$s&lt;/b>&#160;-&#160;%2$s</string>
+    <string name="rates">%1$d&amp;#160;kHz,&amp;#160;%2$d&amp;#160;kbps</string>
+    <string name="artist_and_album">%1$s&amp;#160;/&amp;#160;%2$s</string>
+    <string name="track_song">&lt;b>%1$d&lt;/b>&amp;#160;-&amp;#160;%2$s</string>
+    <string name="year_and_duration">%1$s&amp;#160;-&amp;#160;%2$s</string>
+    <string name="favorite_subtitle">&lt;b>%1$s&lt;/b>&amp;#160;-&amp;#160;%2$s</string>
 
     <!-- Formatting symbols -->
     <string name="slash">/</string>
-    <string name="unknown_year">N&#x2F;A</string>
+    <string name="unknown_year">N&amp;#x2F;A</string>
     <string name="freq_k">%1$dk</string>
-    <string name="favorites_no_position">"&#x20;(00:00)"</string>
+    <string name="favorites_no_position">"&amp;#x20;(00:00)"</string>
 
     <!-- Playback speed menu -->
     <string name="speed_0">0.25x</string>
@@ -48,6 +48,7 @@
     <string name="theme_pref_auto">theme_pref_auto</string>
     <string name="covers_pref">covers_pref</string>
     <string name="covers_lockscreen_pref">covers_lockscreen_pref</string>
+    <string name="covers_folder_pref">covers_folder_pref</string>
     <string name="colorize_notif_pref">colorize_notif_pref</string>
     <string name="notif_actions_pref">notification_actions_pref</string>
     <string name="desaturated_color_pref">desaturated_color_pref</string>

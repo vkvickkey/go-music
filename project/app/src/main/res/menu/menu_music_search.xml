@@ -73,5 +73,16 @@
             android:orderInCategory="10"
             android:title="@string/sorting_pref_album_inv"
             app:showAsAction="never" />
+        <item
+            android:id="@+id/filename_sorting"
+            android:orderInCategory="11"
+            android:title="@string/sorting_pref_filename"
+            app:showAsAction="never" />
+
+        <item
+            android:id="@+id/filename_sorting_inv"
+            android:orderInCategory="12"
+            android:title="@string/sorting_pref_filename_inv"
+            app:showAsAction="never" />
     </group>
 </menu>
